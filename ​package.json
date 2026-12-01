@@ -1,0 +1,28 @@
+{
+  "name": "solana-venta-rapida-blink",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev:server": "ts-node server.ts",
+    "dev:client": "vite",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "@solana/actions": "^1.6.4",
+    "@solana/web3.js": "^1.95.3",
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.3",
+    "@vitejs/plugin-react": "^4.3.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.5.3",
+    "vite": "^5.4.0"
+  }
+}
