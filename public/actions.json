@@ -1,0 +1,12 @@
+{
+  "rules": [
+    {
+      "pathPattern": "/venta-rapida",
+      "apiPath": "/api/actions/venta-rapida"
+    },
+    {
+      "pathPattern": "/api/actions/**",
+      "apiPath": "/api/actions/**"
+    }
+  ]
+}
